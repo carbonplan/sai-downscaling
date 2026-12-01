@@ -40,7 +40,7 @@ jobs:
                   # stamped into every output store as sai_downscaling:version.
                   fetch-depth: 0
 
-            - uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+            - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
               with:
                   role-to-assume: arn:aws:iam::631969445205:role/gha-sai-downscaling-deploy
                   role-session-name: srm-build-image
